@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+
+.container {
+    width: 1000px;
+    max-width: 95%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+
+button {
+    padding: 12px;
+    border: none;
+    background: #667eea;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+}
+
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+
+tr:hover {
+    background: #f5f7ff;
+}
+
+a {
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white;
+    font-size: 13px;
+}
+
+
+.editar {
+    background: #28a745;
+}
+
+.editar:hover {
+    background: #218838;
+}
+
+
+.excluir {
+    background: #dc3545;
+}
+
+.excluir:hover {
+    background: #c82333;
+}
+
+.historico {
+    background: #021af1;
+}
+
+.historico:hover {
+    background: #0008ff;
+}
+
+p {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.status-atrasado {
+    color: red;
+    font-weight: bold;
+}
+
+.status-emprestado {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-devolvido {
+    color: green;
+    font-weight: bold;
+}
+
